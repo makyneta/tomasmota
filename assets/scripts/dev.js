@@ -6,6 +6,12 @@
 
     /* ── Projects data ── */
     const projects = [
+
+      { id:16, title:"Bernardo Delgado", type:"frontend",
+        img:"/assets/images/projects/web-development/bernardo-delgado.webp",
+        demo:"/bernardodelgado",
+        desc:""},
+
       { id:15, title:"Esdras Lopes", type:"frontend",
         img:"/assets/images/projects/web-development/esdras-lopes.webp",
         demo:"https://makyneta.github.io/esdras",

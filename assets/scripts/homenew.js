@@ -3,7 +3,7 @@
     var clock = document.getElementById('mk-hero-clock');
     if (!clock) return;
     function updateLeiriaTime() {
-        clock.textContent = 'LEIRIA — ' + new Intl.DateTimeFormat('en-GB', {
+        clock.textContent = 'LEIRIA — ' + new Intl.DateTimeFormat('pt-PT', {
             timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit', hour12: false
         }).format(new Date());
     }
