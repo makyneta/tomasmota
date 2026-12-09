@@ -1,17 +1,3 @@
-<!DOCTYPE html>
-<html lang="pt-PT">
-
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Bernardo Delgado — Ator e Músico</title>
-    <meta name="description" content="Bernardo Delgado: ator, guitarrista e praticante de Jiu-Jitsu. Estudante de Música Digital na Universidade de Leiria e Oeste.">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="icon" href="img/favicon.png" type="image/png">
-    <style>
         :root {
             --bg: #0b0b0b;
             --bg2: #131313;
@@ -328,6 +314,12 @@
             position: absolute;
             inset: -5% 0;
             will-change: transform
+        }
+
+        .hero .bg picture {
+            display: block;
+            width: 100%;
+            height: 100%
         }
 
         .hero .bg img {
@@ -727,22 +719,40 @@
             gap: clamp(30px, 6vw, 90px)
         }
 
+        .ct {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: clamp(30px, 6vw, 90px);
+            align-items: start
+        }
+
         .soc {
-            display: flex;
-            gap: 12px;
-            margin-top: 30px
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px
         }
 
         .soc a {
+            min-height: 112px;
             display: flex;
+            flex-direction: column;
             align-items: center;
+            justify-content: center;
             gap: 12px;
             border: 1px solid var(--line);
-            padding: 13px 20px;
-            font-size: 12px;
-            letter-spacing: .16em;
+            padding: 18px 12px;
+            font-size: 11px;
+            letter-spacing: .13em;
             text-transform: uppercase;
+            color: var(--mute);
             transition: .3s
+        }
+
+        .soc a i {
+            font-size: 27px;
+            line-height: 1;
+            color: var(--fg);
+            transition: transform .4s var(--ease), color .3s
         }
 
         .soc a:hover {
@@ -751,88 +761,9 @@
             color: #fff
         }
 
-        .soc svg {
-            width: 18px;
-            height: 18px
-        }
-
-        form {
-            display: grid;
-            gap: 22px
-        }
-
-        .f {
-            display: grid;
-            gap: 8px
-        }
-
-        .two {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 22px
-        }
-
-        label {
-            font-size: 11px;
-            letter-spacing: .18em;
-            text-transform: uppercase;
-            color: var(--mute)
-        }
-
-        input,
-        select,
-        textarea {
-            background: none;
-            border: 0;
-            border-bottom: 1px solid var(--line);
-            padding: 10px 0;
-            font-size: 16px;
-            border-radius: 0;
-            outline: 0;
-            transition: border-color .3s;
-            width: 100%
-        }
-
-        select option {
-            background: var(--bg);
-            color: var(--fg)
-        }
-
-        textarea {
-            min-height: 130px;
-            resize: vertical
-        }
-
-        input:focus,
-        select:focus,
-        textarea:focus {
-            border-color: var(--red)
-        }
-
-        .send {
-            justify-self: start;
-            background: var(--fg);
-            color: var(--bg);
-            border: 0;
-            padding: 17px 34px;
-            font-size: 12px;
-            letter-spacing: .2em;
-            text-transform: uppercase;
-            font-weight: 500;
-            cursor: pointer;
-            transition: .3s
-        }
-
-        .send:hover {
-            background: var(--red);
-            color: #fff
-        }
-
-        #st {
-            font-size: 14px;
-            margin: 0;
-            min-height: 22px;
-            color: var(--mute)
+        .soc a:hover i {
+            color: #fff;
+            transform: translateY(-3px) scale(1.08)
         }
 
         footer {
@@ -926,12 +857,8 @@
         }
 
         @media (max-width:520px) {
-            .two {
-                grid-template-columns: 1fr
-            }
-
             .soc {
-                flex-direction: column
+                grid-template-columns: repeat(2, minmax(0, 1fr))
             }
         }
 
@@ -1068,15 +995,6 @@
 
         .soc a:hover svg {
             transform: rotate(-12deg) scale(1.15)
-        }
-
-        .send {
-            position: relative;
-            overflow: hidden
-        }
-
-        .send:active {
-            transform: scale(.97)
         }
 
         .gal .ph.rev {
@@ -1281,281 +1199,3 @@
                 animation: none
             }
         }
-    </style>
-</head>
-
-<body>
-    <div id="pg"></div>
-    <header id="hd">
-        <div class="w nav">
-            <!-- LOGO: adiciona src="..." à imagem abaixo e o texto LOGO desaparece -->
-            <a href="#inicio" class="logo" aria-label="Bernardo Delgado"><img alt="Bernardo Delgado" src="img/header-logo.png">
-                <span class="lg">LOGO</span></a>
-            <nav>
-                <ul id="menu">
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#teatro">Teatro e Ecrã</a></li>
-                    <li><a href="#musica">Música</a></li>
-                    <li><a href="#jiujitsu">Jiu-Jitsu</a></li>
-                    <li><a href="#galeria">Galeria</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                </ul>
-            </nav>
-            <button class="burger" id="bg" aria-label="Menu"><i></i><i></i></button>
-        </div>
-    </header>
-
-    <main>
-        <section class="hero" id="inicio">
-            <div class="bg" id="pb"><img id="heroImg"
-                    src="img/671196993_18587662690033026_4350707790820694460_n.webp"
-                    alt="Bernardo Delgado junto a uma fonte, num jardim"></div>
-            <div class="w">
-                <h1><span class="hl"><span>Bernardo</span></span><span class="hl"><span>Delgado</span></span></h1>
-                <div class="hbar"><span>Ator · Guitarrista · Jiu-Jitsu</span><span style="color:inherit">Leiria,
-                        Portugal</span></div>
-            </div>
-        </section>
-
-        <div class="tick" aria-hidden="true">
-            <div><span>Ator</span><span>Guitarrista</span><span>Jiu-Jitsu</span><span>Música
-                    Digital</span><span>Teatro</span><span>Ator</span><span>Guitarrista</span><span>Jiu-Jitsu</span><span>Música
-                    Digital</span><span>Teatro</span></div>
-        </div>
-
-        <section class="about" id="sobre">
-            <div class="w sec">
-                <div class="lab"><b>01</b>Sobre</div>
-                <div>
-                    <h2><span class="hl"><span>Sobre mim</span></span></h2>
-                    <div class="cols">
-                        <div class="ph rev"><img id="aboutImg" src="img/757345789_17927042508381625_6614744839111411817_n.jpg"
-                                alt="Retrato de Bernardo Delgado de fato verde-claro" loading="lazy"></div>
-                        <div>
-                            <p class="rv">Sou o Bernardo Delgado, ator e guitarrista. Divido o meu percurso entre o
-                                teatro, o ecrã e a música, e encontro no Jiu-Jitsu a disciplina que sustenta tudo o
-                                resto.</p>
-                            <p class="rv">Estudo Música Digital na Escola de Educação e Ciências Sociais da Universidade
-                                de Leiria e Oeste, onde aprofundo a criação e a produção sonora.</p>
-                            <dl class="rv">
-                                <div>
-                                    <dt>Atuação</dt>
-                                    <dd>Teatro do Botão<br>Droumond Productions</dd>
-                                </div>
-                                <div>
-                                    <dt>Instrumento</dt>
-                                    <dd>Guitarra</dd>
-                                </div>
-                                <div>
-                                    <dt>Desporto</dt>
-                                    <dd>Jiu-Jitsu</dd>
-                                </div>
-                                <div>
-                                    <dt>Formação</dt>
-                                    <dd>cTeSP Música Digital @<br>Universidade de Leiria e Oeste</dd>
-                                </div>
-                            </dl>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="alt" id="teatro">
-            <div class="w sec">
-                <div class="lab"><b>02</b>Teatro e Ecrã</div>
-                <div>
-                    <h2><span class="hl"><span>Teatro e ecrã</span></span></h2>
-                    <p class="rv">Do palco à câmara: o percurso como ator em teatro e em produções audiovisuais.</p>
-                    <div class="list" style="margin-top:44px">
-                        <!-- Substitui os href="#" pelos links finais -->
-                        <div class="row rv"><span class="n">01</span>
-                            <div>
-                                <h3>Teatro do Botão</h3>
-                                <p>Ator no elenco da companhia.</p>
-                            </div><a class="go" href="#" target="_blank" rel="noopener">Atualmente <svg
-                                    viewBox="0 0 14 14" fill="none" stroke="currentColor">
-                                    <path d="M2 12 12 2M4 2h8v8" />
-                                </svg></a>
-                        </div>
-                        <div class="row rv"><span class="n">02</span>
-                            <div>
-                                <h3>Resident Evil Leiria</h3>
-                                <p>Mini-série · Droumond Productions</p>
-                            </div><a class="go" href="#" target="_blank" rel="noopener">Mini-série <svg
-                                    viewBox="0 0 14 14" fill="none" stroke="currentColor">
-                                    <path d="M2 12 12 2M4 2h8v8" />
-                                </svg></a>
-                        </div>
-                        <div class="row rv"><span class="n">03</span>
-                            <div>
-                                <h3>Efecto Placebo</h3>
-                                <p>Mini-série · Droumond Productions</p>
-                            </div><a class="go" href="#" target="_blank" rel="noopener">Mini-série <svg
-                                    viewBox="0 0 14 14" fill="none" stroke="currentColor">
-                                    <path d="M2 12 12 2M4 2h8v8" />
-                                </svg></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="musica">
-            <div class="w sec">
-                <div class="lab"><b>03</b>Música</div>
-                <div class="feat">
-                    <div>
-                        <h2><span class="hl"><span>Música</span></span></h2>
-                        <p class="rv">A guitarra é o meu ponto de partida. A formação em Música Digital abre-me o
-                            caminho da composição, do som e da produção.</p>
-                        <p class="rv">Ainda não há lançamentos, mas o trabalho está em curso.</p>
-                        <span class="note rv">Em breve</span>
-                        <div class="chips rv"><span>Guitarra</span><span>Composição</span><span>Produção</span></div>
-                    </div>
-                    <!-- FOTO MÚSICA: adiciona src="..." à imagem -->
-                    <div class="ph rev"><img src="img/825276738_17935826460381625_5532470383664847204_n.jpg" alt="Bernardo Delgado a tocar guitarra">
-                        <div class="slot">Fotografia · Música</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="alt" id="jiujitsu">
-            <div class="w sec">
-                <div class="lab"><b>04</b>Jiu-Jitsu</div>
-                <div class="feat flip">
-                    <div>
-                        <h2><span class="hl"><span>Jiu-Jitsu</span></span></h2>
-                        <p class="rv">Treino Jiu-Jitsu com regularidade. Mais do que um desporto, é uma escola de foco,
-                            humildade e presença, qualidades essenciais a qualquer artista.</p>
-                        <div class="chips rv"><span>Técnica</span><span>Foco</span><span>Resiliência</span></div>
-                    </div>
-                    <!-- FOTO JIU-JITSU: adiciona src="..." à imagem -->
-                    <div class="ph rev"><img src="img/WhatsApp Image 2026-11-30 at 6.12.10 PM.jpeg" alt="Bernardo Delgado a treinar Jiu-Jitsu">
-                        <div class="slot">Fotografia · Jiu-Jitsu</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="galeria">
-            <div class="w sec">
-                <div class="lab"><b>05</b>Galeria</div>
-                <div>
-                    <h2><span class="hl"><span>Galeria</span></span></h2>
-                    <div class="gal" id="gal">
-                        <!-- <div class="ph rev"><img data-from="heroImg" alt="Bernardo junto à fonte"></div>
-                        <div class="ph rev"><img data-from="aboutImg" alt="Bernardo de fato verde"></div> -->
-                        <div class="ph rev"> <img src="img/719109735_17918192553381625_6340221553206980588_n.jpg"> </div>
-                        <div class="ph rev"> <img src="img/825276738_17935826460381625_5532470383664847204_n.jpg"> </div>
-                        <div class="ph rev"> <img src="img/757345789_17927042508381625_6614744839111411817_n.jpg"> </div>
-                        <div class="ph rev"> <img src="img/825276893_17935826451381625_5884569549310992761_n.jpg"> </div>
-                        <div class="ph rev"> <img src="img/836841501_17937111588381625_1572433803946554386_n.jpg"> </div>
-                        <div class="ph rev"> <img src="img/838403659_17937111597381625_1992207159387969069_n.jpg"> </div>
-                        <div class="ph rev"> <img src="img/WhatsApp Image 2026-11-30 at 6.12.10 PM.jpeg"> </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="alt" id="contacto">
-            <div class="w sec">
-                <div class="lab"><b>06</b>Contacto</div>
-                <div>
-                    <h2><span class="hl"><span>Contacto</span></span></h2>
-                    <div class="ct">
-                        <div>
-                            <p class="rv">Para castings, colaborações musicais ou projetos, envia-me uma mensagem.
-                                Respondo o mais brevemente possível.</p>
-                            <div class="soc rv">
-                                <a href="https://www.instagram.com/benden2408" target="_blank" rel="noopener"><svg
-                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                                        <rect x="3" y="3" width="18" height="18" rx="5" />
-                                        <circle cx="12" cy="12" r="4" />
-                                        <circle cx="17.2" cy="6.8" r=".8" fill="currentColor" />
-                                    </svg>Instagram</a>
-                                <a href="https://www.facebook.com/profile.php?id=100076038631222" target="_blank"
-                                    rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor">
-                                        <path
-                                            d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.9c0-.9.3-1.5 1.600-1.500h1.700V3.500c-.3 0-1.300-.1-2.400-.1-2.400 0-4 1.400-4 4.100v2.300H7.700V13h2.700v8z" />
-                                    </svg>Facebook</a>
-                            </div>
-                        </div>
-                        <!-- FORMULÁRIO: define o email em MAIL (no script). Para envio direto, liga a um serviço/backend e substitui o mailto. -->
-                        <form id="fm" class="rv" novalidate>
-                            <div class="two">
-                                <div class="f"><label for="nm">Nome</label><input id="nm" required autocomplete="name">
-                                </div>
-                                <div class="f"><label for="em">Email</label><input id="em" type="email" required
-                                        autocomplete="email"></div>
-                            </div>
-                            <div class="f"><label for="as">Assunto</label><select id="as">
-                                    <option>Atuação / Casting</option>
-                                    <option>Música / Colaboração</option>
-                                    <option>Outro</option>
-                                </select></div>
-                            <div class="f"><label for="ms">Mensagem</label><textarea id="ms" required></textarea></div>
-                            <button class="send" type="submit">Enviar mensagem</button>
-                            <p id="st" role="status"></p>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="w"><span>Copyright © <span id="yr">2026</span> Bernardo Delgado</span><span>Website desenvolvido por <a
-                    href="https://www.makyneta.dev" target="_blank" rel="noopener">Makyneta Unipessoal, Lda.</a></span>
-        </div>
-    </footer>
-    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotografia ampliada"><button class="lbx"
-            id="lbx" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M5 5l14 14M19 5L5 19" />
-            </svg></button><button class="lbn p" id="lbp" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="1.6">
-                <path d="M15 5l-7 7 7 7" />
-            </svg></button><img alt=""><button class="lbn" id="lbn" aria-label="Seguinte"><svg viewBox="0 0 24 24"
-                fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M9 5l7 7-7 7" />
-            </svg></button></div>
-
-    <script>
-        (function () {
-            var MAIL = "EMAIL@EXEMPLO.PT";
-            var $ = function (s) { return document.querySelector(s) }, hd = $('#hd'), pb = $('#pb'), m = $('#menu');
-            var rm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-            $('#yr').textContent = new Date().getFullYear();
-            function sc() { var y = scrollY, h = document.documentElement.scrollHeight - innerHeight; $('#pg').style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')'; hd.classList.toggle('s', y > 40); if (!rm && y < innerHeight) pb.style.transform = 'translate3d(0,' + (y * .16) + 'px,0)' }
-            addEventListener('scroll', function () { requestAnimationFrame(sc) }, { passive: true }); sc();
-            function setMenu(o) { m.classList.toggle('o', o); $('#bg').classList.toggle('x', o); hd.classList.toggle('open', o); document.body.style.overflow = o ? 'hidden' : ''; $('#bg').setAttribute('aria-expanded', o) }
-            $('#bg').onclick = function () { setMenu(!m.classList.contains('o')) };
-            m.addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false) });
-            addEventListener('resize', function () { if (innerWidth > 900) setMenu(false) });
-            var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) } }) }, { threshold: .15, rootMargin: '0px 0px -6% 0px' });
-            document.querySelectorAll('.rv,.rev,h2').forEach(function (el) { if (el.classList.contains('rv')) { var s = [].filter.call(el.parentNode.children, function (c) { return c.classList.contains('rv') }); el.style.transitionDelay = Math.min(s.indexOf(el), 5) * 90 + 'ms' } io.observe(el) });
-            var links = [].slice.call(m.querySelectorAll('a')), so = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id) }) }) }, { rootMargin: '-45% 0px -50% 0px' });
-            document.querySelectorAll('main section[id]').forEach(function (s) { so.observe(s) });
-            document.querySelectorAll('a[href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault() }) });
-            document.querySelectorAll('img[data-from]').forEach(function (i) { i.src = document.getElementById(i.dataset.from).src });
-            var lb = $('#lb'), li = lb.querySelector('img'), gi = [].slice.call(document.querySelectorAll('#gal .ph>img[src]')), ci = 0;
-            function show(n) { ci = (n + gi.length) % gi.length; li.src = gi[ci].src; li.alt = gi[ci].alt; li.style.animation = 'none'; li.offsetWidth; li.style.animation = '' }
-            function openLb(n) { show(n); lb.classList.add('o'); document.body.style.overflow = 'hidden' }
-            function closeLb() { lb.classList.remove('o'); document.body.style.overflow = '' }
-            $('#gal').addEventListener('click', function (e) { var p = e.target.closest('.ph'), i = p && p.querySelector('img[src]'); if (i) openLb(gi.indexOf(i)) });
-            $('#lbx').onclick = closeLb; $('#lbp').onclick = function (e) { e.stopPropagation(); show(ci - 1) }; $('#lbn').onclick = function (e) { e.stopPropagation(); show(ci + 1) };
-            lb.onclick = function (e) { if (e.target === lb) closeLb() };
-            addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeLb(); setMenu(false) } if (lb.classList.contains('o')) { if (e.key === 'ArrowLeft') show(ci - 1); if (e.key === 'ArrowRight') show(ci + 1) } });
-            $('#fm').addEventListener('submit', function (e) {
-                e.preventDefault(); var n = $('#nm').value.trim(), em = $('#em').value.trim(), ms = $('#ms').value.trim(), st = $('#st');
-                if (!n || !/^\S+@\S+\.\S+$/.test(em) || !ms) { st.style.color = 'var(--red)'; st.textContent = 'Preenche o nome, um email válido e a mensagem.'; return }
-                st.style.color = 'var(--mute)'; st.textContent = 'A abrir a tua aplicação de email…';
-                location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent($('#as').value + ' — ' + n) + '&body=' + encodeURIComponent(ms + '\n\n' + n + '\n' + em)
-            });
-        })();
-    </script>
-</body>
-
-</html>
