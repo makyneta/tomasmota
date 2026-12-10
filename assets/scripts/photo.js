@@ -27,12 +27,12 @@ const PROJECTS = [
   { id:2, title:"IberoAlpla @ Torneio Inter-Empresas",
     category:"sport", year:"2024", location:"Marinha Grande", desc:"",
     cover:"/assets/images/projects/photography/iberoalpla.webp",
-    slug:"https://www.behance.net/gallery/231766181/Sport-IA-Inter-Company-Tournament", photoCount:50 },
+    slug:"https://www.behance.net/gallery/231766181/IberoALPLA-no-Torneio-Inter-Empresas", photoCount:50 },
 
   { id:1, title:"Song Raiders",
     category:"event", year:"2024", location:"Marinha Grande", desc:"",
     cover:"/assets/images/projects/photography/cmmg-songraiders.webp",
-    slug:"https://www.behance.net/gallery/231746927/Music-SR-LIve-Performance-at-MG2024CF", photoCount:74 },
+    slug:"https://www.behance.net/gallery/231746927/Song-Raiders-Ao-Vivo-Festas-da-Cidade-Marinha-Grande", photoCount:74 },
 ];
 
 const CATS = [
