@@ -79,9 +79,9 @@ document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
   const VIEW_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>`;
 
   const devData = [
-    { title:"Bernardo Delgado", tags:[],
-      img:"/assets/images/projects/web-development/bernardo-delgado.webp",
-      demo:"/bernardodelgado", info:"" },
+    { title:"Math For Teens", tags:[],
+      img:"/assets/images/projects/web-development/math-for-teens.webp",
+      demo:"https://www.mathforteens.pt", info:"" },
 
     { title:"Libélula Teatro", tags:[],
       img:"/assets/images/projects/web-development/libelula-teatro.webp",
@@ -102,9 +102,9 @@ document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
       img:"/assets/images/projects/photography/cmmg-aniversarioconstituicao.webp",
       view:"https://banlek.com/album/258e41" },
 
-    { title:"30º Fair Play Calazans", cat: isPortuguese ? "Desporto" : "Sport",
-      img:"/assets/images/projects/photography/eseacd-fairplay.webp",
-      view:"https://banlek.com/album/258e71" },
+    { title:"Sala de Espera", cat: isPortuguese ? "Teatro" : "Teatro",
+      img:"/assets/images/projects/photography/tjls-salaespera.webp",
+      view:"https://banlek.com/album/258ffd" },
   ];
 
   const devGrid = document.getElementById('pf-grid-dev');

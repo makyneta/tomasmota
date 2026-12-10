@@ -13,7 +13,8 @@
       padding: clamp(112px, 15vh, 176px) clamp(24px, 8vw, 120px) 96px;
       overflow: hidden;
       color: var(--mk-ink);
-      background: #101310;
+       /* background: #101310; */
+      background: #000000;
     }
     #hero.mk-hero::before {
       position: absolute;

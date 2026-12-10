@@ -19,21 +19,6 @@ const PROJECTS = [
     cover:"/assets/images/projects/photography/cmmg-aniversarioconstituicao.webp",
     slug:"https://banlek.com/album/258e41", photoCount:127 },
 
-  { id:17, title:"XI Café com Livros",
-    category:"event", year:"2026", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/aemgp-cafecomlivros.webp",
-    slug:"https://banlek.com/album/258e57", photoCount:145 },
-
-  { id:16, title:"30º Fair Play Calazans",
-    category:"sport", year:"2026", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/eseacd-fairplay.webp",
-    slug:"https://banlek.com/album/258e71", photoCount:1129 },
-
-  { id:15, title:"ESEACD @ Futurália",
-    category:"event", year:"2026", location:"Lisboa", desc:"",
-    cover:"/assets/images/projects/photography/eseacd-futuralia.webp",
-    slug:"https://banlek.com/album/258881", photoCount:97 },
-
   { id:14, title:"ESEACD @ Centimfe",
     category:"event", year:"2026", location:"Marinha Grande", desc:"",
     cover:"/assets/images/projects/photography/eseacd-centimfe.webp",
@@ -43,51 +28,6 @@ const PROJECTS = [
     category:"event", year:"2026", location:"Lisboa", desc:"",
     cover:"/assets/images/projects/photography/eseacd-rtp.webp",
     slug:"https://banlek.com/album/2588df", photoCount:42 },
-
-  { id:12, title:"18 de Janeiro de 1934",
-    category:"theater", year:"2026", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/aemgp-18jan1934.webp",
-    slug:"https://banlek.com/album/258e65", photoCount:247 },
-
-  { id:11, title:"Festa Final de Época ACM",
-    category:"sport", year:"2025", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/acmarinhense-festa.webp",
-    slug:"https://banlek.com/album/258ed6", photoCount:434 },
-
-  { id:10, title:"Treinos u-13 ACMarinhense",
-    category:"sport", year:"2025", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/acmarinhense-u13.webp",
-    slug:"https://banlek.com/album/258f6a", photoCount:280 },
-
-  { id:9, title:"ACMarinhense @ PombalCup",
-    category:"sport", year:"2025", location:"Pombal", desc:"",
-    cover:"/assets/images/projects/photography/acmarinhense-pombalcup.webp",
-    slug:"https://banlek.com/album/258f1d", photoCount:288 },
-
-  { id:8, title:"XIV Mediateca com Vida",
-    category:"event", year:"2025", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/aemgp-mediatecacomvida.webp",
-    slug:"https://banlek.com/album/258fdb", photoCount:89 },
-
-  { id:7, title:"SLMarinha VS UDBatalha",
-    category:"sport", year:"2025", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/slmarinha-vs-udbatalha.webp",
-    slug:"https://www.behance.net/gallery/216616067/SLMarinha-VS-UDBatalha", photoCount:99 },
-
-  { id:6, title:"Os Penetras @ RTP",
-    category:"event", year:"2024", location:"Lisboa", desc:"",
-    cover:"/assets/images/projects/photography/penetras-rtp.webp",
-    slug:"https://www.behance.net/gallery/232190989/Music-OP-Live-Performance-at-Estrelas-ao-Sabado", photoCount:83 },
-
-  { id:5, title:"Os Penetras",
-    category:"session", year:"2024", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/penetras.webp",
-    slug:"https://www.behance.net/gallery/232210639/Music-OP-Photoshoot", photoCount:43 },
-
-  { id:4, title:"Grupo Desportivo de Pescadores da Costa da Caparica @ SLMarinha",
-    category:"sport", year:"2024", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/gdpcc-slmarinha.webp",
-    slug:"https://www.behance.net/gallery/232285927/Sport-GDPCC-Impor4mill-Sumer-Cup", photoCount:67 },
 
   { id:3, title:"IberoAlpla @ Torneio Inter-Empresas",
     category:"sport", year:"2024", location:"Marinha Grande", desc:"",
@@ -101,11 +41,11 @@ const PROJECTS = [
 ];
 
 const CATS = [
-  { id: 'all', label: 'All' },
-  { id: 'event', label: 'Events' },
-  { id: 'sport', label: 'Sport' },
-  { id: 'theater', label: 'Theatre' },
-  { id: 'session', label: 'Sessions' },
+  { id: 'all', label: 'Tudo' },
+  { id: 'event', label: 'Eventos' },
+  { id: 'sport', label: 'Desporto' },
+  { id: 'theater', label: 'Teatro' },
+  { id: 'session', label: 'Sessões' },
 ];
 
 const availableCategories = new Set(PROJECTS.map(project => project.category));

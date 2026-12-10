@@ -7,39 +7,24 @@
     /* ── Projects data ── */
     const projects = [
 
-      { id:16, title:"Bernardo Delgado", type:"frontend",
-        img:"/assets/images/projects/web-development/bernardo-delgado.webp",
-        demo:"/bernardodelgado",
-        desc:""},
-
-      { id:15, title:"Esdras Lopes", type:"frontend",
-        img:"/assets/images/projects/web-development/esdras-lopes.webp",
-        demo:"https://makyneta.github.io/esdras",
-        desc:""},
-
-      { id:14, title:"Victor Campos", type:"frontend",
+      { id:13, title:"Victor Campos", type:"frontend",
         img:"/assets/images/projects/web-development/victor-campos.webp",
         demo:"https://makyneta.github.io/victor",
         desc:""},
 
-      { id:13, title:"Math For Teens", type:"fullstack",
+      { id:12, title:"Math For Teens", type:"fullstack",
         img:"/assets/images/projects/web-development/math-for-teens.webp",
         demo:"https://www.mathforteens.pt",
         desc:""},
 
-      { id:12, title:"Nicholas Moraes", type:"frontend",
+      { id:11, title:"Nicholas Moraes", type:"frontend",
         img:"/assets/images/projects/web-development/nicholas-moraes.webp",
         demo:"https://makyneta.github.io/m0rwes",
         desc:""},
 
-      { id:11, title:"Libélula Teatro", type:"frontend",
+      { id:10, title:"Libélula Teatro", type:"frontend",
         img:"/assets/images/projects/web-development/libelula-teatro.webp",
         demo:"https://libelulateatro.lovable.app",
-        desc:""},
-
-      { id:10, title:"Mr. Devix", type:"frontend",
-        img:"/assets/images/projects/web-development/mr-devix.webp",
-        demo:"https://makyneta.github.io/mrdevix",
         desc:""},
 
       { id:9, title:"Clube Atletismo de Marinha Grande", type:"fullstack",
@@ -67,19 +52,14 @@
         demo:"https://makyneta.github.io/amalias",
         desc:""},
 
-      { id:4, title:"LS Videomaker", type:"frontend",
+      { id:3, title:"LS Videomaker", type:"frontend",
         img:"/assets/images/projects/web-development/ls-videomaker.webp",
         demo:"https://makyneta.github.io/lsvideomaker",
         desc:""},
 
-      { id:3, title:"Nickz", type:"frontend",
+      { id:2, title:"Nickz", type:"frontend",
         img:"/assets/images/projects/web-development/nickz.webp",
         demo:"https://makyneta.github.io/nickz",
-        desc:""},
-
-      { id:2, title:"Francisco Ferreira", type:"frontend",
-        img:"/assets/images/projects/web-development/francisco-ferreira.webp",
-        demo:"https://makyneta.github.io/franciscoferreira",
         desc:""},
 
       { id:1, title:"Tiago Pedro", type:"frontend",
