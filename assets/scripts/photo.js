@@ -1,28 +1,23 @@
 const PROJECTS = [
-  { id:7, title:"Volta aos 7 - Vidrala",
+  { id:6, title:"Volta aos 7 - Vidrala",
     category:"sport", year:"2026", location:"Marinha Grande", desc:"",
     cover:"/assets/images/projects/photography/camg-voltaaos7.webp",
     slug:"https://banlek.com/album/28868e", photoCount:143 },
 
-  { id:6, title:"Campeonato Nacional de Clubes ao Ar Livre",
+  { id:5, title:"Campeonato Nacional de Clubes ao Ar Livre",
     category:"sport", year:"2026", location:"Coimbra", desc:"",
     cover:"/assets/images/projects/photography/fpa-nacionalclubes.webp",
     slug:"https://banlek.com/album/235f08", photoCount:670 },
 
-  { id:5, title:"Sala de Espera",
+  { id:4, title:"Sala de Espera",
     category:"theater", year:"2026", location:"Leiria", desc:"",
     cover:"/assets/images/projects/photography/tjls-salaespera.webp",
     slug:"https://banlek.com/album/258ffd", photoCount:132 },
 
-  { id:4, title:"50º Aniversário da Constituição Portuguesa",
+  { id:3, title:"50º Aniversário da Constituição Portuguesa",
     category:"event", year:"2026", location:"Marinha Grande", desc:"",
     cover:"/assets/images/projects/photography/cmmg-aniversarioconstituicao.webp",
     slug:"https://banlek.com/album/258e41", photoCount:127 },
-
-  { id:3, title:"ESEACD @ Centimfe",
-    category:"event", year:"2026", location:"Marinha Grande", desc:"",
-    cover:"/assets/images/projects/photography/eseacd-centimfe.webp",
-    slug:"https://banlek.com/album/2588b6", photoCount:187 },
 
   { id:2, title:"IberoAlpla @ Torneio Inter-Empresas",
     category:"sport", year:"2024", location:"Marinha Grande", desc:"",
