@@ -17,9 +17,8 @@
   // redes sociais — UMA só lista, usada no header (desktop) e no footer. Edita os links aqui.
   const SOCIALS = [
     ["instagram", "Instagram", "https://www.instagram.com/makynetadev"],
-    ["facebook-f", "Facebook", "https://www.facebook.com/makynetadev"],
     ["linkedin-in", "LinkedIn", "https://www.linkedin.com/in/makynetadev"],
-    ["x-twitter", "Twitter/X", "https://x.com/makynetadev"],
+    ["facebook-f", "Facebook", "https://www.facebook.com/makynetadev"],
     ["tiktok", "TikTok", "https://www.tiktok.com/@makynetadev"],
     ["youtube", "YouTube", "https://www.youtube.com/@makynetadev"],
     ["spotify", "Spotify", "https://open.spotify.com/artist/6yeSNGnAbSuO392huJnV4Q"],
