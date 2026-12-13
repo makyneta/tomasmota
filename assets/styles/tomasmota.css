@@ -1200,3 +1200,143 @@
                 animation: none
             }
         }
+
+
+        /* CV */
+
+
+/* CERTIFICADOS */
+
+.certificates {
+    background: var(--bg2);
+}
+
+.cert-list {
+    border-top: 1px solid var(--line);
+}
+
+.cert-item {
+    display: grid;
+    grid-template-columns: 70px 1fr auto;
+    gap: 24px;
+    align-items: center;
+    padding: clamp(24px, 3vw, 38px) 0;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+    isolation: isolate;
+}
+
+.cert-item::before {
+    content: "";
+    position: absolute;
+    inset: 0 -20px;
+    background: var(--fg);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform .5s var(--ease);
+    z-index: -1;
+}
+
+.cert-item:hover::before {
+    transform: scaleY(1);
+}
+
+.cert-item > * {
+    transition: color .4s;
+}
+
+.cert-item:hover {
+    color: var(--bg);
+}
+
+.cert-item:hover p {
+    color: color-mix(in srgb, var(--bg) 65%, transparent);
+}
+
+.cert-number {
+    font: 500 20px var(--hd);
+    color: var(--red);
+    letter-spacing: .06em;
+}
+
+.cert-type {
+    display: block;
+    font-size: 11px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 7px;
+}
+
+.cert-info h3 {
+    font: 600 clamp(28px, 4vw, 52px)/1 var(--hd);
+    text-transform: uppercase;
+    margin: 0 0 8px;
+    transition: transform .5s var(--ease);
+}
+
+.cert-item:hover h3 {
+    transform: translateX(10px);
+}
+
+.cert-info p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.cert-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid currentColor;
+    padding: 12px 20px;
+    font-size: 11px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+.cert-link svg {
+    width: 14px;
+    height: 14px;
+    transition: transform .3s;
+}
+
+.cert-link:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: #fff;
+}
+
+.cert-link:hover svg {
+    transform: translate(3px, -3px);
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+    .cert-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .cert-link {
+        justify-self: start;
+        margin-top: 10px;
+    }
+
+    .cert-item:hover h3 {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cert-item,
+    .cert-item::before,
+    .cert-info h3,
+    .cert-link,
+    .cert-link svg {
+        transition: none !important;
+    }
+}
