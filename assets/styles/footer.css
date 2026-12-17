@@ -203,8 +203,53 @@
   overflow: hidden;
 }
 
+.mk-ben-dialog[open] {
+  animation: mk-ben-dialog-in .24s cubic-bezier(.2,.75,.25,1) both;
+}
+
+.mk-ben-dialog.is-closing {
+  animation: mk-ben-dialog-out .18s ease-in both;
+}
+
 .mk-ben-dialog::backdrop {
   background: rgba(0,0,0,.82);
+  animation: mk-ben-backdrop-in .24s ease-out both;
+}
+
+.mk-ben-dialog.is-closing::backdrop {
+  animation: mk-ben-backdrop-out .18s ease-in both;
+}
+
+@keyframes mk-ben-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes mk-ben-dialog-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px) scale(.96);
+  }
+}
+
+@keyframes mk-ben-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes mk-ben-backdrop-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
 }
 
 .mk-ben-dialog-image {
@@ -228,6 +273,15 @@
   font-size: 1.35rem;
   line-height: 1;
   cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mk-ben-dialog[open],
+  .mk-ben-dialog.is-closing,
+  .mk-ben-dialog::backdrop,
+  .mk-ben-dialog.is-closing::backdrop {
+    animation: none;
+  }
 }
 
 @media (max-width: 900px) {
