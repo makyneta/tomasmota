@@ -1,1 +1,39 @@
-document.getElementById('current-year-refined').textContent = new Date().getFullYear();
+const yearRefined = document.getElementById('current-year-refined');
+if (yearRefined) {
+  yearRefined.textContent = new Date().getFullYear();
+}
+
+const benButton = document.querySelector('.mk-ben-tribute-button');
+const benDialog = document.querySelector('.mk-ben-dialog');
+const benDialogImage = document.querySelector('.mk-ben-dialog-image');
+const benDialogClose = document.querySelector('.mk-ben-dialog-close');
+
+if (benButton && benDialog && benDialogImage && benDialogClose) {
+  benButton.addEventListener('click', () => {
+    benDialogImage.src = benButton.dataset.benImage;
+
+    if (typeof benDialog.showModal === 'function') {
+      benDialog.showModal();
+    } else {
+      benDialog.setAttribute('open', '');
+    }
+  });
+
+  benDialogClose.addEventListener('click', () => {
+    if (typeof benDialog.close === 'function') {
+      benDialog.close();
+    } else {
+      benDialog.removeAttribute('open');
+    }
+  });
+
+  benDialog.addEventListener('click', (event) => {
+    if (event.target === benDialog) {
+      if (typeof benDialog.close === 'function') {
+        benDialog.close();
+      } else {
+        benDialog.removeAttribute('open');
+      }
+    }
+  });
+}

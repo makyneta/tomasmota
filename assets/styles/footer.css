@@ -145,6 +145,91 @@
   color: rgba(237,233,226,.25);
 }
 
+.mk-ben-tribute {
+  width: 100%;
+  min-height: 1.35rem;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .18rem 1rem;
+  background: rgba(0,255,136,.055);
+  color: rgba(237,233,226,.62);
+  text-align: center;
+  border-top: 1px solid rgba(0,255,136,.12);
+}
+
+.mk-ben-tribute p {
+  margin: 0;
+  font-family: 'Sofia Sans Extra Condensed', sans-serif;
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.mk-ben-tribute-button {
+  flex-shrink: 0;
+  border: 1px solid rgba(237,233,226,.22);
+  border-radius: 2px;
+  background: transparent;
+  color: rgba(237,233,226,.62);
+  padding: .12rem .42rem;
+  font-family: 'Fira Code', monospace;
+  font-size: .52rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.mk-ben-tribute-button:hover,
+.mk-ben-tribute-button:focus-visible {
+  border-color: rgba(0,255,136,.55);
+  color: #00ff88;
+}
+
+.mk-ben-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(90vw, 720px);
+  max-height: 90vh;
+  padding: 0;
+  border: 1px solid rgba(0,255,136,.45);
+  background: #070707;
+  color: #ede9e2;
+  overflow: hidden;
+}
+
+.mk-ben-dialog::backdrop {
+  background: rgba(0,0,0,.82);
+}
+
+.mk-ben-dialog-image {
+  display: block;
+  width: 100%;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+.mk-ben-dialog-close {
+  position: absolute;
+  top: .55rem;
+  right: .55rem;
+  z-index: 1;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid rgba(237,233,226,.35);
+  border-radius: 50%;
+  background: rgba(7,7,7,.88);
+  color: #fff;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
 @media (max-width: 900px) {
   .mk-footer-bar {
     flex-direction: column;
@@ -181,5 +266,14 @@
   .mk-footer-legal {
     font-size: .64rem;
     gap: .3rem .6rem;
+  }
+
+  .mk-ben-tribute {
+    gap: .35rem;
+    padding: .22rem .65rem;
+  }
+
+  .mk-ben-tribute p {
+    font-size: .62rem;
   }
 }
