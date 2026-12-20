@@ -80,17 +80,17 @@ document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
 
   const devData = [
 
+    { title:"Bernardo Delgado", tags:[],
+      img:"/assets/images/projects/web-development/bernardo-delgado.webp",
+      demo:"https://makyneta.dev/ben", info:"" },
+
     { title:"Libélula Teatro", tags:[],
       img:"/assets/images/projects/web-development/libelula-teatro.webp",
       demo:"https://libelulateatro.lovable.app/", info:"" },
-
-    { title:"Clube Atletismo de Marinha Grande", tags:[],
-      img:"/assets/images/projects/web-development/clube-atletismo-de-marinha-grande.webp",
-      demo:"https://www.catletismomg.pt", info:"" },
       
-    { title:"Nicholas Simões", tags:[],
-      img:"/assets/images/projects/web-development/nicholas-simoes.webp",
-      demo:"https://makyneta.github.io/nico", info:"" },
+    { title:"Juventude Socialista Marinha Grande", tags:[],
+      img:"/assets/images/projects/web-development/juventude-socialista-marinha-grande.webp",
+      demo:"https://makyneta.github.io/jsmarinhagrande", info:"" },
   ];
 
   const photoData = [

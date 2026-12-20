@@ -7,6 +7,11 @@
     /* ── Projects data ── */
     const projects = [
 
+      { id:14, title:"Bernardo Delgado", type:"frontend",
+        img:"/assets/images/projects/web-development/bernardo-delgado.webp",
+        demo:"https://www.makyneta.dev/ben",
+        desc:""},
+
       { id:13, title:"Victor Campos", type:"frontend",
         img:"/assets/images/projects/web-development/victor-campos.webp",
         demo:"https://makyneta.github.io/victor",
@@ -27,19 +32,19 @@
         demo:"https://libelulateatro.lovable.app",
         desc:""},
 
-      { id:9, title:"Clube Atletismo de Marinha Grande", type:"fullstack",
+      { id:9, title:"Juventude Socialista Marinha Grande", type:"frontend",
+        img:"/assets/images/projects/web-development/juventude-socialista-marinha-grande.webp",
+        demo:"https://makyneta.github.io/jsmarinhagrande",
+        desc:""},
+
+      { id:8, title:"Clube Atletismo de Marinha Grande", type:"fullstack",
         img:"/assets/images/projects/web-development/clube-atletismo-de-marinha-grande.webp",
         demo:"https://www.catletismomg.pt",
         desc:""},
 
-      { id:8, title:"Nicholas Simões", type:"frontend",
+      { id:7, title:"Nicholas Simões", type:"frontend",
         img:"/assets/images/projects/web-development/nicholas-simoes.webp",
         demo:"https://makyneta.github.io/nico",
-        desc:""},
-
-      { id:7, title:"Juventude Socialista Marinha Grande", type:"frontend",
-        img:"/assets/images/projects/web-development/js-marinhagrande.webp",
-        demo:"https://makyneta.github.io/jsmarinhagrande",
         desc:""},
 
       { id:6, title:"Mayday", type:"frontend",
