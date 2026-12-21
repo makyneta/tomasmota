@@ -92,7 +92,7 @@
       content: "";
       box-shadow: 0 0 0 42px rgba(183,213,141,.025), 0 0 0 84px rgba(183,213,141,.02);
       animation: mk-orbit 28s linear infinite;
-    }
+    } */
     #hero .mk-orbit-mark { position: absolute; top: 13%; right: 15%; width: 9px; height: 9px; border-radius: 50%; background: #b7d58d; box-shadow: 0 0 24px #b7d58d; }
     #hero .mk-visual-card {
       position: relative;
