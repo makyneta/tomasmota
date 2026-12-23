@@ -7,15 +7,15 @@
     /* ── Projects data ── */
     const projects = [
 
-      { id:14, title:"Bernardo Delgado", type:"frontend",
+      /* { id:14, title:"Bernardo Delgado", type:"frontend",
         img:"/assets/images/projects/web-development/bernardo-delgado.webp",
         demo:"https://www.makyneta.dev/ben",
-        desc:""},
+        desc:""}, */
 
-      { id:13, title:"Victor Campos", type:"frontend",
+      /* { id:13, title:"Victor Campos", type:"frontend",
         img:"/assets/images/projects/web-development/victor-campos.webp",
         demo:"https://makyneta.github.io/victor",
-        desc:""},
+        desc:""}, */
 
       { id:12, title:"Math For Teens", type:"fullstack",
         img:"/assets/images/projects/web-development/math-for-teens.webp",
