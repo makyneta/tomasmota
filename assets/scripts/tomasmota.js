@@ -1,7 +1,8 @@
 (function () {
     var $ = function (s) { return document.querySelector(s) }, hd = $('#hd'), pb = $('#pb'), m = $('#menu');
     var rm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-    $('#yr').textContent = new Date().getFullYear();
+    var year = $('#yr');
+    if (year) year.textContent = new Date().getFullYear();
     function sc() { var y = scrollY, h = document.documentElement.scrollHeight - innerHeight; $('#pg').style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')'; hd.classList.toggle('s', y > 40); if (!rm && y < innerHeight) pb.style.transform = 'translate3d(0,' + (y * .16) + 'px,0)' }
     addEventListener('scroll', function () { requestAnimationFrame(sc) }, { passive: true }); sc();
     function setMenu(o) { m.classList.toggle('o', o); $('#bg').classList.toggle('x', o); hd.classList.toggle('open', o); document.body.style.overflow = o ? 'hidden' : ''; $('#bg').setAttribute('aria-expanded', o) }
@@ -14,12 +15,41 @@
     document.querySelectorAll('main section[id]').forEach(function (s) { so.observe(s) });
     document.querySelectorAll('a[href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault() }) });
     document.querySelectorAll('img[data-from]').forEach(function (i) { i.src = document.getElementById(i.dataset.from).src });
-    var lb = $('#lb'), li = lb.querySelector('img'), gi = [].slice.call(document.querySelectorAll('#gal .ph>img[src]')), ci = 0;
-    function show(n) { ci = (n + gi.length) % gi.length; li.src = gi[ci].src; li.alt = gi[ci].alt; li.style.animation = 'none'; li.offsetWidth; li.style.animation = '' }
-    function openLb(n) { show(n); lb.classList.add('o'); document.body.style.overflow = 'hidden' }
-    function closeLb() { lb.classList.remove('o'); document.body.style.overflow = '' }
-    $('#gal').addEventListener('click', function (e) { var p = e.target.closest('.ph'), i = p && p.querySelector('img[src]'); if (i) openLb(gi.indexOf(i)) });
-    $('#lbx').onclick = closeLb; $('#lbp').onclick = function (e) { e.stopPropagation(); show(ci - 1) }; $('#lbn').onclick = function (e) { e.stopPropagation(); show(ci + 1) };
-    lb.onclick = function (e) { if (e.target === lb) closeLb() };
-    addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeLb(); setMenu(false) } if (lb.classList.contains('o')) { if (e.key === 'ArrowLeft') show(ci - 1); if (e.key === 'ArrowRight') show(ci + 1) } });
+    var lb = $('#lb'), li = $('#lb-image'), caption = $('#lb-caption'), count = $('#lb-count'),
+        gi = [].slice.call(document.querySelectorAll('#gal .ph>img[src]')), ci = 0;
+    function show(n) {
+        ci = (n + gi.length) % gi.length;
+        li.src = gi[ci].src;
+        li.alt = gi[ci].alt;
+        caption.textContent = gi[ci].alt || '';
+        count.textContent = String(ci + 1).padStart(2, '0') + ' / ' + String(gi.length).padStart(2, '0');
+        li.style.animation = 'none';
+        li.offsetWidth;
+        li.style.animation = '';
+    }
+    function openLb(n) {
+        show(n);
+        if (typeof lb.showModal === 'function') lb.showModal();
+        else lb.setAttribute('open', '');
+        document.body.style.overflow = 'hidden';
+        $('#lbx').focus();
+    }
+    function closeLb() {
+        if (typeof lb.close === 'function' && lb.open) lb.close();
+        else lb.removeAttribute('open');
+        document.body.style.overflow = '';
+        gi[ci] && gi[ci].closest('.ph').focus();
+    }
+    $('#gal').addEventListener('click', function (e) { var p = e.target.closest('.ph'), i = p && p.querySelector('img[src]'); if (i) openLb(gi.indexOf(i)); });
+    $('#lbx').onclick = closeLb;
+    $('#lbp').onclick = function (e) { e.stopPropagation(); show(ci - 1); };
+    $('#lbn').onclick = function (e) { e.stopPropagation(); show(ci + 1); };
+    lb.onclick = function (e) { if (e.target === lb) closeLb(); };
+    lb.addEventListener('close', function () { document.body.style.overflow = ''; gi[ci] && gi[ci].closest('.ph').focus(); });
+    addEventListener('keydown', function (e) {
+        if (!lb.open) return;
+        if (e.key === 'Escape') { closeLb(); setMenu(false); }
+        if (e.key === 'ArrowLeft') show(ci - 1);
+        if (e.key === 'ArrowRight') show(ci + 1);
+    });
 })();
