@@ -1,0 +1,131 @@
+.holiday-popup {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, .72);
+  backdrop-filter: blur(8px);
+}
+
+.holiday-popup[hidden] {
+  display: none;
+}
+
+.holiday-popup__dialog {
+  position: relative;
+  width: min(820px, 100%);
+  max-height: calc(100svh - 48px);
+  overflow: auto;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 18px;
+  background: #111;
+  color: #fff;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+  display: grid;
+  grid-template-columns: minmax(260px, .82fr) minmax(320px, 1fr);
+  align-items: stretch;
+}
+
+.holiday-popup__close {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .72);
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.holiday-popup__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 17px 0 0 17px;
+}
+
+.holiday-popup__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(32px, 5vw, 56px);
+  text-align: left;
+}
+
+.holiday-popup__kicker {
+  margin: 0 0 8px;
+  color: #b7d58d;
+  font-family: "Fira Code", monospace;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.holiday-popup__title {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: .95;
+}
+
+.holiday-popup__message {
+  margin: 16px 0 22px;
+  color: #d5d5d5;
+  line-height: 1.55;
+}
+
+.holiday-popup__button {
+  display: inline-flex;
+  align-self: flex-start;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: #b7d58d;
+  color: #101310;
+  font-family: "Fira Code", monospace;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+body.holiday-popup-open {
+  overflow: hidden;
+}
+
+@media (max-width: 720px) {
+  .holiday-popup {
+    padding: 12px;
+  }
+
+  .holiday-popup__dialog {
+    width: min(520px, 100%);
+    grid-template-columns: 1fr;
+    max-height: calc(100svh - 24px);
+  }
+
+  .holiday-popup__image {
+    height: auto;
+    max-height: none;
+    border-radius: 17px 17px 0 0;
+  }
+
+  .holiday-popup__content {
+    padding: 22px 18px;
+    text-align: left;
+  }
+
+  .holiday-popup__title {
+    font-size: 40px;
+  }
+}
