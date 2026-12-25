@@ -569,12 +569,18 @@
       flex-direction: column;
       gap: .55rem;
     }
-    #home-contact .home-contact-field:nth-child(4) { grid-column: 1 / -1; }
+    #home-contact .home-contact-field:nth-child(5) { grid-column: 1 / -1; }
     #home-contact .home-contact-field label {
       color: #a7aaa6;
       font: 10px "Fira Code", monospace;
       letter-spacing: .1em;
       text-transform: uppercase;
+    }
+    #home-contact .home-contact-required-note {
+      grid-column: 1 / -1;
+      margin: -.35rem 0 0;
+      color: #a7aaa6;
+      font: 10px/1.5 "Fira Code", monospace;
     }
     #home-contact .home-contact-field input,
     #home-contact .home-contact-field select,
@@ -631,7 +637,7 @@
     }
     @media (max-width: 520px) {
       #home-contact .home-contact-form { grid-template-columns: 1fr; }
-      #home-contact .home-contact-field:nth-child(4) { grid-column: auto; }
+      #home-contact .home-contact-field:nth-child(5) { grid-column: auto; }
       #home-contact .home-contact-submit { width: 100%; }
     }
     @media (prefers-reduced-motion: reduce) {

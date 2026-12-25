@@ -375,7 +375,7 @@
           <span class="about-tag">MÚSICO</span>
           <span class="about-tag">POLÍTICO</span>
         </div>
-        <a class="about-cta" href="/tomasmota">
+        <a class="about-cta" href="tomasmota.html">
           <span>Saiba mais</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
@@ -402,15 +402,15 @@
 
       <form class="home-contact-form" action="https://formspree.io/f/xvgbagja" method="POST">
         <div class="home-contact-field">
-          <label for="home-contact-name">Nome</label>
-          <input id="home-contact-name" type="text" name="TM.Makyneta_Name" placeholder="O seu nome" autocomplete="name" required>
+          <label for="home-contact-name">Nome <span aria-hidden="true">*</span></label>
+          <input id="home-contact-name" type="text" name="makynetaNome" placeholder="O seu nome" autocomplete="name" required>
         </div>
         <div class="home-contact-field">
-          <label for="home-contact-email">E-mail</label>
-          <input id="home-contact-email" type="email" name="TM.Makyneta_Email" placeholder="oseu@email.com" autocomplete="email" required>
+          <label for="home-contact-email">E-mail <span aria-hidden="true">*</span></label>
+          <input id="home-contact-email" type="email" name="makynetaEmail" placeholder="o.seu@email.com" autocomplete="email" required>
         </div>
         <div class="home-contact-field">
-          <label for="home-contact-service">Serviço</label>
+          <label for="home-contact-service">Serviço <span aria-hidden="true">*</span></label>
           <select id="home-contact-service" name="_subject" required>
             <option value="" disabled selected>Selecione um serviço</option>
             <option value="Desenvolvimento web">Desenvolvimento web</option>
@@ -418,9 +418,14 @@
           </select>
         </div>
         <div class="home-contact-field">
-          <label for="home-contact-message">Mensagem</label>
-          <textarea id="home-contact-message" name="TM.Makyneta_Message" placeholder="Escreva aqui a sua mensagem..." rows="4" required></textarea>
+          <label for="home-contact-phone">Telefone</label>
+          <input id="home-contact-phone" type="tel" name="makynetaTelefone" placeholder="+351 912 345 678" autocomplete="tel">
         </div>
+        <div class="home-contact-field">
+          <label for="home-contact-message">Mensagem <span aria-hidden="true">*</span></label>
+          <textarea id="home-contact-message" name="makynetaMensagem" placeholder="Escreva aqui a sua mensagem..." rows="4" required></textarea>
+        </div>
+        <p class="home-contact-required-note">* obrigatório.</p>
         <button class="home-contact-submit" type="submit">
           <span>Enviar mensagem</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>

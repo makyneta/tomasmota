@@ -30,7 +30,7 @@
 
 <body>
     <div id="pg"></div>
-    <header id="hd">
+    <!-- <header id="hd">
         <div class="w nav">
             <a href="#inicio" class="logo" aria-label="Tomás Mota"><img alt="Tomás Mota"
                     src="/assets/images/ui/tomas/sobre-header.webp">
@@ -47,7 +47,9 @@
             </nav>
             <button class="burger" id="bg" aria-label="Menu"><i></i><i></i></button>
         </div>
-    </header>
+    </header> -->
+
+<!-- <div id="tomasHeader"></div> -->
 
     <main>
         <section class="hero" id="inicio">
@@ -141,7 +143,7 @@
                             <div class="cert-info">
                                 <span class="cert-type">Certificação de Participação</span>
                                 <h3>IV Jornadas Healthy Campus</h3>
-                                <p>Universidade de Leiria e Oeste · 2026</p>
+                                <p>2026 · Universidade de Leiria e Oeste<br><i>(antigo Instituto Politécnico de Leiria)</i></p>
                             </div>
 
                             <a href="/assets/pdf/ulo_ivjornadashealthycampus.pdf" class="cert-link" target="_blank" rel="noopener noreferrer"
@@ -159,7 +161,7 @@
                             <div class="cert-info">
                                 <span class="cert-type">Diploma - Término de Curso</span>
                                 <h3>Curso Profissional Técnico de Multimédia</h3>
-                                <p>Agrupamento de Escolas Marinha Grande Poente · 2026</p>
+                                <p>2026 · Agrupamento de Escolas Prof. Cesário Silva, Marinha Grande<br><i>(antigo Agrupamento de Escolas Marinha Grande Poente)</i></p>
                             </div>
 
                             <a href="/assets/pdf/aemgp_cursoprofissionaltecnicomultimedia.pdf" class="cert-link" target="_blank" rel="noopener noreferrer"
@@ -177,7 +179,7 @@
                             <div class="cert-info">
                                 <span class="cert-type">Certificado de Participação</span>
                                 <h3>Fake Ou Facto</h3>
-                                <p>Instituto Português do Desporto e Juventude · 2026</p>
+                                <p>2026 · Instituto Português do Desporto e Juventude</p>
                             </div>
 
                             <a href="/assets/pdf/ipdj_fakeoufacto.pdf" class="cert-link" target="_blank" rel="noopener noreferrer"
@@ -195,7 +197,7 @@
                             <div class="cert-info">
                                 <span class="cert-type">Certificado</span>
                                 <h3>Maximizar a IA no Seu Negócio</h3>
-                                <p>Santander Open Academy, Microsoft, Founderz · 2026</p>
+                                <p>2026 · Santander Open Academy, Microsoft, Founderz</p>
                             </div>
 
                             <a href="/assets/pdf/soa_maximizarianonegocio.pdf" class="cert-link" target="_blank" rel="noopener noreferrer"
@@ -255,6 +257,36 @@
             </button>
         </div>
     </dialog>
+
+
+<!-- <script>
+  var v = Date.now();
+
+  fetch("/assets/ui/header/tomas.html?v=" + v)
+    .then(function(r) {
+      if (!r.ok) throw new Error("Header não encontrado: " + r.status);
+      return r.text();
+    })
+    .then(function(data) {
+      var container = document.getElementById("tomasHeader");
+      container.innerHTML = data;
+
+      var link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = "/assets/styles/header.css?v=" + v;
+
+      var script = document.createElement("script");
+      script.src = "/assets/scripts/header.js?v=" + v;
+      link.onload = function() {
+        document.body.appendChild(script);
+      };
+      document.head.appendChild(link);
+    })
+    .catch(function(error) {
+      console.error(error);
+    });
+</script> -->
+
 </body>
 
 </html>

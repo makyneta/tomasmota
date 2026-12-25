@@ -22,12 +22,13 @@
   const isOpen = () => menu.classList.contains('active');
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('#mobile-menu-toggle-btn')) {
+    const target = e.target instanceof Element ? e.target : null;
+    if (target && target.closest('#mobile-menu-toggle-btn')) {
       isOpen() ? close() : open();
       return;
     }
-    if (e.target.closest('#mobile-menu a')) return close();
-    if (e.target === menu) return close();
+    if (target && target.closest('#mobile-menu a')) return close();
+    if (target === menu) return close();
   });
 
   document.addEventListener('keydown', function (e) {
