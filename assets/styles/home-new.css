@@ -554,7 +554,8 @@
       color: #b7d58d;
       background: rgba(183, 213, 141, .06);
     }
-    #home-contact .home-contact-link svg { width: 17px; height: 17px; }
+    #home-contact .home-contact-link svg,
+    #home-contact .home-contact-link i { width: 17px; height: 17px; font-size: 17px; text-align: center; }
     #home-contact .home-contact-link span:last-child { color: #b7d58d; }
 
     #home-contact .home-contact-form {
