@@ -3,6 +3,7 @@ document.querySelectorAll('.year').forEach(el => {
   el.textContent = new Date().getFullYear();
 });
 
+/* Cookie banner disabled on this page.
 (function() {
   if (!document.querySelector('link[href="/assets/styles/cookies.css"]')) {
     const cookieStyles = document.createElement('link');
@@ -17,6 +18,7 @@ document.querySelectorAll('.year').forEach(el => {
     document.head.appendChild(cookieConsent);
   }
 })();
+*/
 
 var v = Date.now();
 

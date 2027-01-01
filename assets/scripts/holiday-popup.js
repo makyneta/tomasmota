@@ -22,7 +22,7 @@
   function isHolidayPeriod() {
     var date = lisbonDateParts();
     return (date.month === 12 && date.day >= 20) ||
-      (date.month === 1 && date.day >= 1 && date.day <= 6);
+      (date.month === 1 && date.day >= 1 && date.day <= 2);
   }
 
   function closePopup(popup) {
